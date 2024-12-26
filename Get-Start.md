@@ -1,4 +1,7 @@
 Welcome to the imageset-editor wiki!
+
+## download
+[windows-x86_64-py3.12](https://github.com/jaguar-ninja/imageset-editor/releases/download/v1.0.1/imageset-editor_windows_64bit_py3.12.7.exe)
 ## config
 The app will load config from `./config.yaml`, and the content as follow:
 ```yaml
