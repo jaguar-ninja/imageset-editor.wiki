@@ -1,4 +1,16 @@
 Welcome to the imageset-editor wiki!
+## config
+The app will load config from `./config.yaml`, and the content as follow:
+```yaml
+# repo dir, "./repo" by default
+repo_dir: "/path/to/imageset/repo"
+# host, "localhost" by default
+host: "localhost"
+# port: 1420 by default
+port: 1420
+# save image format. "JPEG" or "PNG". "JPEG" by default.
+image_ext: "JPEG"
+```
 
 ## create new imageset and upload images
 in the start page, click the new button and then input the imageset name. A empty imageset has been created. The app will automatically jump.
@@ -9,6 +21,36 @@ click `ADD TRAIN CONCEPT` button and input concept name and repeat to create a c
 
 click the concept you just created. after jumping to the detail page, click the add button in the toolbar, drag images to the dialog and click "finish" button.
 ![addimages](https://github.com/user-attachments/assets/def62ab2-9aee-4c19-9894-4164d092c8b0)
+
+
+click "explore imageset" to package your imageset. And click "open in file explore" to open your imageset in file explore.
+
+![explore](https://github.com/user-attachments/assets/ceadd095-30eb-4930-9357-52eab5473014)
+
+The directory structure of the imageset in the file explorer is as follows. `src` contains the train dataset and `reg` contains the regular dataset.
+```
+imageset-<imageset name>
+  src
+    <repeat>_<concept name>
+      000000.jpeg
+      000001.jpeg
+      ......
+    <repeat>_<concept name>
+      000000.jpeg
+      000001.jpeg
+      ......
+  reg
+    <repeat>_<concept name>
+      000000.jpeg
+      000001.jpeg
+      ......
+    <repeat>_<concept name>
+      000000.jpeg
+      000001.jpeg
+      ......  
+```
+
+
 
 ## remove duplicate images
 In general, the first step taken with a dataset is to remove duplicate images. click the "detect duplicate images" button in the toolbar, the app will detect all similar images. 
